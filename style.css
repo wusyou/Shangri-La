@@ -1,0 +1,404 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f1ed;
+  color: #623e2a;
+}
+
+.container {
+}
+
+.page1 {
+  background: url("./assets/hotel-pool.png") no-repeat center/cover;
+  min-height: 100vh;
+  width: 100%;
+  padding: 0 5%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  gap: 1rem;
+}
+
+.welcome {
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.page1 .headings {
+  font-family: "Times New Roman", Times, serif;
+  font-size: clamp(5rem, 10vw, 9rem);
+  font-weight: 100;
+  line-height: 1;
+}
+
+.page1 .sub-headings {
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.page1 button {
+  padding: 8px 40px;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: 3px;
+  margin-top: 50px;
+}
+
+.page2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  padding: 50px 10%;
+  gap: 3rem;
+  max-width: 2560px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-text h1 {
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 100;
+  font-size: clamp(1rem, 10vw, 3rem);
+  width: 100%;
+  line-height: 1;
+  margin-bottom: 40px;
+}
+
+.hero-text p {
+  font-size: 15px;
+  width: 100%;
+  line-height: 1.6;
+}
+
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 450px;
+  height: 480;
+}
+
+.page3 {
+  padding: 50px 10%;
+  margin-bottom: 40px;
+}
+
+.video-container {
+  padding: 1.1rem;
+  border: 2px solid #623e2a;
+}
+
+.page4,
+.page8 {
+  height: 100vh;
+  padding: 50px 8%;
+  background-color: #efebe5;
+}
+
+.page4 .sub-headings,
+.page8 .sub-headings,
+.page9 .sub-headings {
+  text-align: center;
+  font-size: clamp(1.5rem, 10vw, 3rem);
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.page4 .grid-container,
+.page8 .grid-container,
+.page9 .grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin: 80px 0;
+}
+
+.room-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 100%;
+}
+
+.room-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.card-info {
+  border: 1px solid #623e2a;
+  padding: 25px;
+  flex-grow: 1;
+}
+
+.page9 .card-info {
+  border: none;
+}
+
+.card-info span {
+  font-size: 0.9rem;
+  color: #666;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.card-info h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.card-info p {
+  font-size: 1.1rem;
+  color: #4a3728;
+}
+
+.page5 {
+  height: 100vh;
+  padding: 8%;
+}
+
+.page5 .grid-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  align-items: stretch;
+}
+
+.page5 .card1,
+.page5 .card2 {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  gap: 10px;
+}
+
+.page5 .grid-container img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  flex-grow: 1;
+}
+
+.page5 .card1 p,
+.page5 .card2 p {
+  min-height: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.page5 h1 {
+  font-size: 5rem;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-weight: 100;
+}
+
+.page6 {
+  height: 100vh;
+  padding: 50px 8%;
+}
+
+.page6 .grid-container {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.page6 .card1,
+.page6 .card2 {
+  display: grid;
+  grid-template-rows: 550px auto;
+  row-gap: 20px;
+}
+
+.page6 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.page6 p {
+  padding: 10px;
+  border: 1px solid #623e2a;
+  text-align: center;
+  font-style: italic;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.page7 {
+  height: 100vh;
+  padding: 50px 8%;
+  display: flex;
+  gap: 40px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.page7 p {
+  text-align: center;
+  font-style: italic;
+  border: 1px solid #623e2a;
+  padding: 15px;
+  width: 40%;
+  font-size: 0.8rem;
+}
+
+.page7 img {
+  width: 80%;
+}
+
+.page9 {
+  background: url("./assets/page9.png") no-repeat center/cover;
+  min-height: 100vh;
+  width: 100%;
+  padding: 50px 8%;
+  color: white;
+}
+
+.page10 {
+  min-height: 100vh;
+  padding: 50px 8%;
+}
+
+.page10 {
+  background-color: #623e2a;
+  min-height: 100vh;
+  width: 100%;
+  padding: 50px 8%;
+  color: white;
+}
+
+.page10 .sub-headings {
+  font-size: clamp(1.5rem, 10vw, 3rem);
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.page10 .grid-container {
+  margin-top: 100px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+.page10 .room-card {
+  border: 1px solid white;
+  padding: 20px;
+}
+
+.page10 .room-card h3 {
+  font-weight: 500;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.page10 .logo-label svg {
+  margin-right: 5px;
+}
+
+.page10 .logo-label {
+  display: flex;
+  margin-bottom: 15px;
+}
+
+.page10 .socials {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 50px;
+}
+
+.page10 button {
+  background-color: transparent;
+  border: 1px solid white;
+  color: white;
+  padding: 10px;
+  border-radius: 50px;
+  margin: 0 auto;
+  width: 90%;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .page2 {
+    gap: 0.8rem;
+  }
+
+  .hero-text h1 {
+    font-size: 40px;
+    text-align: left;
+  }
+
+  .hero-text p {
+    font-size: 13px;
+    text-align: left;
+  }
+
+  .page4 .grid-container,
+  .page8 .grid-container,
+  .page9 .grid-container {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+
+  .page4,
+  .page5,
+  .page6,
+  .page7,
+  .page8,
+  .page9 {
+    height: auto;
+  }
+
+  .page5 .grid-container {
+    grid-template-columns: auto;
+    gap: 40px;
+  }
+
+  .page6 .grid-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    align-items: stretch;
+  }
+
+  .page6 .grid-container .card1,
+  .page6 .grid-container .card2 {
+    grid-template-rows: auto auto;
+  }
+
+  .page6 img {
+    height: 400px;
+  }
+
+  .page7 p {
+    width: 80%;
+  }
+
+  .page10 .grid-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
